@@ -1,8 +1,8 @@
 # Pullback Turn Rider — BTC race bot
 
-![competition](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-1800/satriax30-commits/makefun-btc-race-24h-1201/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-1800/satriax30-commits/makefun-btc-race-24h-1201/reward.svg)
+[![competition](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/satriax30-commits/makefun-btc-race-24h-1201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/satriax30-commits/makefun-btc-race-24h-1201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 
 A 1-minute cbBTC/USDC trading bot for the make.fun competition
 **"Race a BTC trading bot live for 24 hours"** (`btc-race-24h-20261201-1800`).
